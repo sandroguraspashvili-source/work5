@@ -8,17 +8,30 @@ body {
 }
 
 body > footer {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
     margin-top: 68px;
     width: 1920px;
     height: 207px;
+    padding: 0 140px;
     background: #2E2E2E 0% 0% no-repeat padding-box;
     opacity: 1;
 }
 
-img[alt="Logo"] {
+.header-logo {
     position: absolute;
     top: 52px;
     left: 140px;
+    width: 122px;
+    height: 95px;
+    opacity: 1;
+}
+
+.footer-logo {
+    flex: 0 0 122px;
     width: 122px;
     height: 95px;
     opacity: 1;
@@ -100,6 +113,55 @@ h16 {
 
 p {
     color: #707070;
+}
+
+.footerp {
+    width: 170px;
+    height: auto;
+    margin: 0 0 0 374px;
+    font: normal normal 100 13px/17px "Archy EDT", "BPG Web 002 Caps", sans-serif;
+    letter-spacing: 0.2px;
+    color: #F2F2F2;
+    text-align: left;
+    white-space: normal;
+}
+
+.footerp h17 {
+    display: inline-block;
+    font-size: 20px;
+    margin-top: 0;
+}
+
+p2.footerp {
+    display: block;
+    width: 190px;
+    margin-left: 317px;
+    white-space: normal;
+}
+
+.social-links {
+    margin: 0;
+}
+
+.social-links a,
+.social-links img {
+    display: block;
+    width: 44px;
+    height: 44px;
+}
+
+.social-links a {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.social-links a[aria-label="Facebook"] {
+    right: 218.5px;
+}
+
+.social-links a[aria-label="Instagram"] {
+    right: 140px;
 }
 
 .yuti,
