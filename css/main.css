@@ -7,6 +7,14 @@
 body {
 }
 
+body > footer {
+    margin-top: 68px;
+    width: 1920px;
+    height: 207px;
+    background: #2E2E2E 0% 0% no-repeat padding-box;
+    opacity: 1;
+}
+
 img[alt="Logo"] {
     position: absolute;
     top: 52px;
@@ -60,4 +68,107 @@ nav ul {
     fill: none;
     stroke: currentColor;
     stroke-width: 1;
+}
+
+h1,
+h2 {
+    width: 437px;
+    height: 53px;
+    margin: 138px 0 0 139px;
+    font: normal normal 100 40px/53px "Archy EDT", "BPG Web 002 Caps", sans-serif;
+    letter-spacing: 0.4px;
+    color: #707070;
+    text-align: left;
+    white-space: nowrap;
+    opacity: 1;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+h11,
+h12,
+h13,
+h14,
+h15,
+h16 {
+    color: #707070;
+}
+
+p {
+    color: #707070;
+}
+
+.yuti,
+.yuti2 {
+    display: flex;
+    gap: 95.5px;
+}
+
+.yuti {
+    margin: 70px 0 0 140px;
+}
+
+.yuti2 {
+    margin: 70px 0 0 140px;
+}
+
+.load-more-button {
+    display: block;
+    width: max-content;
+    margin: 56px auto 0;
+    font: normal normal 100 30px/40px "Archy EDT", "BPG Web 002 Caps", sans-serif;
+    letter-spacing: 0.3px;
+    color: #707070;
+    text-align: left;
+    background-color: #FFFFFF;
+    border: 0;
+    border-bottom: 1px solid #707070;
+}
+
+h2 {
+    margin: 56px 0 0 139px;
+}
+
+.box1 {
+    position: relative;
+    width: 483px;
+    height: 563px;
+    background: #FFFFFF 0% 0% no-repeat padding-box;
+    box-shadow: 0 3px 6px #00000029;
+    opacity: 1;
+}
+h11,h12,h13,h14,h15,h16 {
+    display: block;
+    font-family: "Archy EDT", "BPG Web 002 Caps", sans-serif;
+    font-size: 30px;
+    font-weight: 100;
+    letter-spacing: 0.3px;
+    margin-left:12px;
+    margin-top:20px;
+}
+
+.box1 p {
+    position: absolute;
+    top: 375px;
+    left: 12px;
+    width: 446px;
+    height: 48px;
+    margin: 0;
+}
+
+.card-more-button {
+    position: absolute;
+    right: 13px;
+    bottom: 35px;
+    font: normal normal 100 24px/32px "Archy EDT", "BPG Web 002 Caps", sans-serif;
+    letter-spacing: 0;
+    color: #707070;
+    text-align: left;
+    padding: 0;
+    border: 0;
+    background: transparent;
 }
